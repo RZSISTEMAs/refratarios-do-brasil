@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://refratariosdobrasil.com.br/sitemap.xml
