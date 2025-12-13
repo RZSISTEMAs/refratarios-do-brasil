@@ -1,20 +1,20 @@
-# Refratários do Brasil - Landing Page Corporativa
+# Refratários do Brasil - Soluções em Reformas e Caldeiras
 
-Este repositório contém o código-fonte da landing page oficial da **Refratários do Brasil**, uma empresa líder no fornecimento de materiais refratários e serviços de alvenaria industrial.
+Este repositório contém o código-fonte da landing page oficial da **Refratários do Brasil**, uma empresa especializada em **mão de obra, reformas e fabricação** de caldeiras, fornos industriais e secadores de soja.
 
-O projeto foi inteiramente redesenhado para refletir uma identidade **"Autoridade Industrial"**, focando em clareza, profissionalismo e alta performance.
+O projeto foi inteiramente redesenhado para refletir uma identidade de **"Autoridade Técnica"**, focando na expertise da equipe e na qualidade da execução.
 
 ## 🚀 Sobre o Projeto
 
-A landing page foi desenvolvida com o objetivo de apresentar os produtos e serviços da empresa de forma moderna e responsiva. O design prioriza a experiência do usuário, oferecendo fácil acesso às especificações técnicas e canais de contato.
+A landing page foi desenvolvida com o objetivo de destacar a **prestação de serviços especializados**, onde o fornecimento de material refratário entra como um diferencial agregado à obra.
 
 **Principais Características:**
 
+- **Foco em Serviços**: Estrutura prioriza a "Mão de Obra" (Caldeiras, Fornos, Secadores) sobre a venda de produtos.
 - **Design Corporativo**: Tema "Dark Navy & Safety Orange" que transmite confiança e solidez.
 - **Semântica HTML5**: Estrutura de código limpa e otimizada para SEO.
 - **CSS3 Moderno**: Uso de variáveis CSS, Flexbox e Grid Layout para total responsividade.
-- **JavaScript Otimizado**: Carregamento assíncrono e animações leves (Scroll Reveal).
-- **Modais de Especificação**: Popups interativos para exibir dados técnicos sem recarregar a página.
+- **JavaScript Otimizado**: Carregamento assíncrono e animações leves.
 - **Totalmente Responsivo**: Adapta-se perfeitamente a desktops, tablets e smartphones.
 
 ## 🛠️ Tecnologias Utilizadas
